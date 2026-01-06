@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "208713779782",
+    "project_id": "appointmentbooking-98328",
+    "storage_bucket": "appointmentbooking-98328.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:208713779782:android:742e24fca6438a22629847",
+        "android_client_info": {
+          "package_name": "com.example.appointment_booking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqS7XLnv0Js8y_83QGGkYQMHYVVUi11VI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
